@@ -8,6 +8,7 @@ This wiki documents the game's features, technical systems, development environm
 
 - [Latest Release](https://github.com/EMIX028/MinecraftDS/releases)
 - [Controls](Controls)
+- [Gameplay](Gameplay)
 
 ## Technical Documentation
 
