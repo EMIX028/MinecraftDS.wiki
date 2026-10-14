@@ -18,4 +18,4 @@ This wiki documents the game's features, technical systems, development environm
 - [Building from Source](Building-from-Source)
 - [Assets & Credits](Assets-and-Credits)
 - [License](https://github.com/EMIX028/MinecraftDS/blob/main/LICENSE)
-- [Notice](https://github.com/EMIX028/MinecraftDS/NOTICE)
+- [Notice](https://github.com/EMIX028/MinecraftDS/blob/main/NOTICE)
