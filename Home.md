@@ -6,7 +6,7 @@ This wiki documents the game's features, technical systems, development environm
 
 ## General
 
-- [Latest Release](../../releases)
+- [Latest Release](https://github.com/EMIX028/MinecraftDS/releases)
 - [Controls](Controls)
 
 ## Technical Documentation
@@ -17,4 +17,5 @@ This wiki documents the game's features, technical systems, development environm
 
 - [Building from Source](Building-from-Source)
 - [Assets & Credits](Assets-and-Credits)
-- [License](LICENSE) & [Notice](NOTICE)
+- [License](https://github.com/EMIX028/MinecraftDS/LICENSE)
+- [Notice](https://github.com/EMIX028/MinecraftDS/NOTICE)
